@@ -16,8 +16,9 @@ sections:
         and recordings are linked where available.
 
         ### 2026
+        - **[New Zealand Statistical Association Conference, University of Auckland](https://www.stats.org.nz/nzsa2026/schedule.php)** — *Flexible Spectral Models for Gravitational-Wave Astronomy* (14 Dec 2026) · [animations](https://avivajpeyi.github.io/lisa_talk_plots/nzsa/).
         - **[2026 International Training Workshop on Frontiers from Quanta to Cosmos Physics (FQCP2026)](https://indico.ictp-ap.ucas.ac.cn/event/5/overview), ICTP-AP / UCAS, Beijing** — delivered a training lecture for Master's and PhD students on Bayesian parameter estimation for compact binary coalescences in LIGO and LISA (Aug–Sep 2026).
-        - **[2nd New Horizons for Psi Workshop, Beijing](https://indico.ictp-ap.ucas.ac.cn/event/3/timetable/?view=standard)** — *Accelerated Bayesian noise estimation for multivariate and non-stationary LISA data* (25 Aug 2026).
+        - **[2nd New Horizons for Psi Workshop, Beijing](https://indico.ictp-ap.ucas.ac.cn/event/3/contributions/61/)** — *Accelerated Bayesian noise estimation for multivariate and non-stationary LISA data* (25 Aug 2026).
 
         ### 2025
         - **BayesComp 2025** — *Bayesian computation in astrophysics* (invited session)
