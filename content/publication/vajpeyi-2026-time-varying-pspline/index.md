@@ -14,4 +14,5 @@ publication: '*arXiv e-prints*'
 hugoblox:
   ids:
     arxiv: '2611.19293'
+publishDate: '2026-11-14'
 ---
