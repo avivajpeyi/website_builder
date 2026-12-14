@@ -1,5 +1,6 @@
 ---
-title: Multivariate Bayesian P-spline estimation of spectral density matrices, with application to LISA TDI noise
+title: Multivariate Bayesian P-spline estimation of spectral density matrices, with
+  application to LISA TDI noise
 authors:
 - Avi Vajpeyi
 - Renate Meyer
