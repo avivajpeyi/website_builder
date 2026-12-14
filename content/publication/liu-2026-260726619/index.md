@@ -9,12 +9,13 @@ authors:
 - Jianan Liu
 - Patricio Maturana-Russel
 - Avi Vajpeyi
-date: '2026-07-29'
+date: '2026-12-02'
 publication_types:
-- manuscript
-publication: '*arXiv e-prints*'
+- article-journal
+publication: '*Physical Review D*'
 publishDate: '2026-07-29'
 hugoblox:
   ids:
+    doi: 10.1103/w643-rpsr
     arxiv: '2607.26619'
 ---
