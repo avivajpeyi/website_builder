@@ -22,8 +22,8 @@ sections:
         - **[2nd New Horizons for Psi Workshop, Beijing](https://indico.ictp-ap.ucas.ac.cn/event/3/contributions/61/)** — *Accelerated Bayesian noise estimation for multivariate and non-stationary LISA data* (25 Aug 2026).
 
         ### 2025
-        - **BayesComp 2025** — *Bayesian computation in astrophysics* (invited session)
-        - **10th AUT Mathematical Modelling and Analytics Symposium** — *Multivariate time-series spectral analysis with splines* (Nov 2025); applications to EEG, financial, and astrophysical data
+        - **BayesComp 2025** — *Accelerating Bayesian Inference on Populations of Merging Binary Black Hole via Active Learning* (invited session, Jun 2025) · [Slides](https://avivajpeyi.github.io/BayesComp25/)
+        - **10th AUT Mathematical Modelling and Analytics Symposium** — *Multivariate time-series spectral analysis with splines* (Nov 2025); applications to EEG, financial, and astrophysical data · [Conference abstract](https://openrepository.aut.ac.nz/server/api/core/bitstreams/3863199d-5d65-449d-be14-1fea31f7e441/content#page=17)
 
         ### 2024
         - **COMPAS Meeting** — *Active machine learning with deep GPs for COMPAS population inference* (Nov 2024)
@@ -55,7 +55,7 @@ sections:
         - **Raising the Bar, Auckland** — *Celestial Songs: A Cosmic Spacetime Symphony*, Auckland Fish Market (Aug 2024) — [event](https://www.rtbevent.com/avi-vajpeyi) · [podcast](https://on.soundcloud.com/RmtkF1HNNLwW8B8X8)
         - **Future Me, Auckland** — *Thump in the Night: statistics and the hunt for black holes* (Jun 2024)
         - **MOTAT STEM Fair** — public engagement event (2025)
-        - **Pint of Science, Melbourne** — *Black Holes: The Ultimate Snitches* (2019–2022)
+        - **Pint of Science, Melbourne** — *Black Holes: The Ultimate Snitches* (2019–2022) · [Recording](https://www.youtube.com/watch?v=Si0YA1CF6dQ)
 
   - block: markdown
     id: media
