@@ -17,7 +17,6 @@ sections:
 
         ### 2026
         - **[New Zealand Statistical Association Conference, University of Auckland](https://www.stats.org.nz/nzsa2026/schedule.php)** — *Flexible Spectral Models for Gravitational-Wave Astronomy* (14 Dec 2026) · [animations](https://avivajpeyi.github.io/lisa_talk_plots/nzsa/).
-        - **L2D Noise call, online** — *Multivariate Bayesian P-spline Estimation of Spectral Density Matrices*.
         - **[2026 International Training Workshop on Frontiers from Quanta to Cosmos Physics (FQCP2026)](https://indico.ictp-ap.ucas.ac.cn/event/5/overview), ICTP-AP / UCAS, Beijing** — delivered a training lecture for Master's and PhD students on Bayesian parameter estimation for compact binary coalescences in LIGO and LISA (Aug–Sep 2026).
         - **[2nd New Horizons for Psi Workshop, Beijing](https://indico.ictp-ap.ucas.ac.cn/event/3/contributions/61/)** — *Accelerated Bayesian noise estimation for multivariate and non-stationary LISA data* (25 Aug 2026).
 
@@ -27,7 +26,6 @@ sections:
 
         ### 2024
         - **COMPAS Meeting** — *Active machine learning with deep GPs for COMPAS population inference* (Nov 2024)
-        - **Flatiron Institute** — *Mind the Gaps: time–frequency approaches for analysing LISA data with gaps* (Jul 2024)
 
         ### 2023
         - **NZ Summer School on Gravitational Waves** — instruction on Bayesian parameter estimation for compact-binary inspiral signals (Feb 2023)
