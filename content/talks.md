@@ -18,7 +18,6 @@ sections:
         ### 2026
         {{< featured-talks >}}
 
-        - **[2nd New Horizons for Psi Workshop](https://indico.ictp-ap.ucas.ac.cn/event/3/timetable/?view=standard), UCAS, Beijing** — *Accelerated Bayesian noise estimation for multivariate and non-stationary LISA data* (research talk, 25 Aug 2026) · [Talk abstract](https://indico.ictp-ap.ucas.ac.cn/event/3/contributions/61/) · [Private deck archive](https://github.com/avivajpeyi/talk-beijing-new-horizons-backup/releases).
         - **L2D Noise Call (online)** — *Multivariate Bayesian P-spline Estimation of Spectral Density Matrices* · [related paper](https://arxiv.org/abs/2607.04833) · [Private deck archive](https://github.com/avivajpeyi/talk-l2d-multivar-psd-backup/releases).
 
         ### 2025
@@ -31,7 +30,8 @@ sections:
         - **COMPAS Meeting** — *Active machine learning with deep GPs for COMPAS population inference* (Nov 2024)
 
         ### 2023
-        - **University of Auckland, What We Do Seminar** — *Unveiling the Universe’s GW Symphony* (16 Aug 2023) · [Private deck archive](https://github.com/avivajpeyi/talk-uoa-physics-backup/releases).
+        {{< what-we-do-talk >}}
+
         - **NZ Summer School on Gravitational Waves** — Bayesian parameter estimation for compact-binary inspiral signals (Feb 2023) · [Workshop notebook](https://avivajpeyi.github.io/gw_pe_tutorial/workshop_notebook.html).
         - **NZ Gravity Workshop, University of Canterbury** — *Parallelization Techniques*, one-hour tutorial (Aug 2023) · [Tutorial materials](https://avivajpeyi.github.io/parallelization_techniques/).
 
