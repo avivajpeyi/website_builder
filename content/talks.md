@@ -56,10 +56,11 @@ sections:
     content:
       title: Public Engagement & Outreach
       text: |-
+        {{< raising-the-bar-feature >}}
+
         {{< youtube ULhmrVJuA3A >}}
 
         - **Auckland Astronomical Society** — *Celestial Songs: A Cosmic Spacetime Symphony*, guest lecture at Stardome Observatory (Aug 2025) — [recording](https://www.youtube.com/watch?v=ULhmrVJuA3A)
-        - **Raising the Bar, Auckland** — *Celestial Songs: A Cosmic Spacetime Symphony*, Auckland Fish Market (Aug 2024) — [event](https://www.rtbevent.com/avi-vajpeyi) · [podcast](https://on.soundcloud.com/RmtkF1HNNLwW8B8X8)
         - **Future Me, Auckland** — *Thump in the Night: statistics and the hunt for black holes* (Jun 2024)
         - **MOTAT STEM Fair** — public engagement event (2025)
         - **Pint of Science, Melbourne** — *Black Holes: The Ultimate Snitches* (9 May 2022) · [Recording](https://www.youtube.com/watch?v=Si0YA1CF6dQ) · [View slides](https://drive.google.com/file/d/1Y6Tm7M4nnhPaBHjsX6Y71y6e-XMALyED/preview)
