@@ -1,4 +1,23 @@
 (() => {
+  for (const link of document.querySelectorAll('[data-lecture-link]')) {
+    const player = document.getElementById(link.getAttribute('aria-controls'));
+    const template = player?.querySelector('[data-lecture-player]');
+    const mount = player?.querySelector('[data-lecture-mount]');
+    if (!template?.content || !mount) continue;
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const open = player.hidden;
+      player.hidden = !open;
+      link.setAttribute('aria-expanded', String(open));
+      link.textContent = open ? 'Close lecture' : 'Watch lecture';
+      if (open) {
+        player.closest('article')?.querySelector('video')?.pause();
+        mount.replaceChildren(template.content.cloneNode(true));
+      } else mount.replaceChildren();
+    });
+  }
+
   const frames = [...document.querySelectorAll('[data-talk-preview]')];
   if (!frames.length) return;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
