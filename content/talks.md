@@ -17,7 +17,7 @@ sections:
 
         ### 2026
         - **[New Zealand Statistical Association Conference, University of Auckland](https://www.stats.org.nz/nzsa2026/schedule.php)** — *Flexible Spectral Models for Gravitational-Wave Astronomy* (14 Dec 2026) · [animations](https://avivajpeyi.github.io/lisa_talk_plots/nzsa/).
-        - **[2026 International Training Workshop on Frontiers from Quanta to Cosmos Physics (FQCP2026)](https://indico.ictp-ap.ucas.ac.cn/event/5/overview), ICTP-AP / UCAS, Beijing** — delivered a training lecture for Master's and PhD students on Bayesian parameter estimation for compact binary coalescences in LIGO and LISA (Aug–Sep 2026).
+        - **[2026 International Training Workshop on Frontiers from Quanta to Cosmos Physics (FQCP2026)](https://indico.ictp-ap.ucas.ac.cn/event/5/overview), ICTP-AP / UCAS, Beijing** — delivered a training lecture for Master's and PhD students on Bayesian parameter estimation for compact binary coalescences in LIGO and LISA (Aug–Sep 2026) · [course materials and animations](https://nz-gravity.github.io/FQCP2026_GW_data_analysis/).
         - **[2nd New Horizons for Psi Workshop, Beijing](https://indico.ictp-ap.ucas.ac.cn/event/3/contributions/61/)** — *Accelerated Bayesian noise estimation for multivariate and non-stationary LISA data* (25 Aug 2026).
         - **L2D Noise Call (online)** — *Multivariate Bayesian P-spline Estimation of Spectral Density Matrices* · [related paper](https://arxiv.org/abs/2607.04833).
 
@@ -29,6 +29,7 @@ sections:
         - **COMPAS Meeting** — *Active machine learning with deep GPs for COMPAS population inference* (Nov 2024)
 
         ### 2023
+        - **University of Auckland, What We Do Seminar** — *Unveiling the Universe’s GW Symphony* (16 Aug 2023)
         - **NZ Summer School on Gravitational Waves** — instruction on Bayesian parameter estimation for compact-binary inspiral signals (Feb 2023)
         - **NZ Gravity Workshop, University of Canterbury** — *Parallelization Techniques*, one-hour tutorial (Aug 2023)
 
@@ -67,8 +68,21 @@ sections:
         ### College of Wooster
         - **Senior Independent Study public presentation (2018)** — *Studying Universality with Physics Engines* · [Recording](https://youtu.be/WO29NsupaRs) · [Thesis listing](https://physics.wooster.edu/lindner/theses/)
         - **Three Minute Thesis (2018)** — *Studying Universality with Physics Engines* · [Recording](https://youtu.be/SSXzVLq8OhM)
+
+        [![Avi presenting his granular-flow research poster](/media/talks/wooster-senior-study-poster.jpg)](https://youtu.be/WO29NsupaRs)
+
+        *Senior Independent Study poster. Photo: [Wooster Physics annual report](https://physics.wooster.edu/wp-content/uploads/2021/06/AnnualReport_2018.pdf#page=14).*
+
         - **Senior Class Welcome, Commencement (2018)** · [Watch my speech](https://youtu.be/B8sbtUuv6ps?si=K1s5e7rrAMiIXcwX&t=2220) · [Official programme](https://openworks.wooster.edu/commencement/243/) · [Speech in the Physics annual report](https://physics.wooster.edu/wp-content/uploads/2021/06/AnnualReport_2018.pdf#page=3)
+
+        [![Avi holding up his skateboard at the commencement podium](/media/talks/wooster-commencement-skateboard.png)](https://youtu.be/B8sbtUuv6ps?si=K1s5e7rrAMiIXcwX&t=2220)
+
+        *Senior Class Welcome. Photo: [Wooster Physics annual report](https://physics.wooster.edu/wp-content/uploads/2021/06/AnnualReport_2018.pdf#page=3).*
+
         - **Storing Memory in Light (2017)** — A short piece on geometric phase from my Junior Independent Study · [Wooster Physics guest article](https://woosterphysicists.scotblogs.wooster.edu/2017/08/03/storing-memory-in-light-jr-is-guest-blog-by-avi-vajpeyi/)
+
+        ### LIGO Summer Undergraduate Research Fellowship
+        - **Final presentation (2016)** — *Use of the Bayes Factor to Improve the Detection of Binary Black Hole Systems* · [Presentation PDF](https://dcc.ligo.org/public/0127/T1600254/001/AviVajpeyi_PresentationLIGO16.pdf)
 
   - block: markdown
     id: media
