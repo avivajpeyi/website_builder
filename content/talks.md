@@ -19,6 +19,7 @@ sections:
         - **[New Zealand Statistical Association Conference, University of Auckland](https://www.stats.org.nz/nzsa2026/schedule.php)** — *Flexible Spectral Models for Gravitational-Wave Astronomy* (14 Dec 2026) · [animations](https://avivajpeyi.github.io/lisa_talk_plots/nzsa/).
         - **[2026 International Training Workshop on Frontiers from Quanta to Cosmos Physics (FQCP2026)](https://indico.ictp-ap.ucas.ac.cn/event/5/overview), ICTP-AP / UCAS, Beijing** — delivered a training lecture for Master's and PhD students on Bayesian parameter estimation for compact binary coalescences in LIGO and LISA (Aug–Sep 2026).
         - **[2nd New Horizons for Psi Workshop, Beijing](https://indico.ictp-ap.ucas.ac.cn/event/3/contributions/61/)** — *Accelerated Bayesian noise estimation for multivariate and non-stationary LISA data* (25 Aug 2026).
+        - **L2D Noise Call (online)** — *Multivariate Bayesian P-spline Estimation of Spectral Density Matrices* · [related paper](https://arxiv.org/abs/2607.04833).
 
         ### 2025
         - **BayesComp 2025** — *Accelerating Bayesian Inference on Populations of Merging Binary Black Hole via Active Learning* (invited session, Jun 2025) · [Slides](https://avivajpeyi.github.io/BayesComp25/)
@@ -54,6 +55,20 @@ sections:
         - **Future Me, Auckland** — *Thump in the Night: statistics and the hunt for black holes* (Jun 2024)
         - **MOTAT STEM Fair** — public engagement event (2025)
         - **Pint of Science, Melbourne** — *Black Holes: The Ultimate Snitches* (2019–2022) · [Recording](https://www.youtube.com/watch?v=Si0YA1CF6dQ)
+
+  - block: markdown
+    id: earlier-work
+    content:
+      title: Earlier Talks & Writing
+      text: |-
+        ### Monash University
+        - **PhD mid-candidature talk** · [Recording](https://youtu.be/IBqUUBmSSfI)
+
+        ### College of Wooster
+        - **Senior Independent Study public presentation (2018)** — *Studying Universality with Physics Engines* · [Recording](https://youtu.be/WO29NsupaRs) · [Thesis listing](https://physics.wooster.edu/lindner/theses/)
+        - **Three Minute Thesis (2018)** — *Studying Universality with Physics Engines* · [Recording](https://youtu.be/SSXzVLq8OhM)
+        - **Senior Class Welcome, Commencement (2018)** · [Watch my speech](https://youtu.be/B8sbtUuv6ps?si=K1s5e7rrAMiIXcwX&t=2220) · [Official programme](https://openworks.wooster.edu/commencement/243/) · [Speech in the Physics annual report](https://physics.wooster.edu/wp-content/uploads/2021/06/AnnualReport_2018.pdf#page=3)
+        - **Storing Memory in Light (2017)** — A short piece on geometric phase from my Junior Independent Study · [Wooster Physics guest article](https://woosterphysicists.scotblogs.wooster.edu/2017/08/03/storing-memory-in-light-jr-is-guest-blog-by-avi-vajpeyi/)
 
   - block: markdown
     id: media
