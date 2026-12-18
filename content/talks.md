@@ -22,8 +22,7 @@ sections:
         - **L2D Noise Call (online)** — *Multivariate Bayesian P-spline Estimation of Spectral Density Matrices* · [related paper](https://arxiv.org/abs/2607.04833) · [Slides](https://github.com/avivajpeyi/talk-l2d-multivar-psd-backup/releases).
 
         ### 2025
-        - **BayesComp 2025** — *Accelerating Bayesian Inference on Populations of Merging Binary Black Hole via Active Learning* (invited session, Jun 2025) · [Slides](https://avivajpeyi.github.io/BayesComp25/)
-        - **10th AUT Mathematical Modelling and Analytics Symposium** — *Multivariate time-series spectral analysis with splines* (Nov 2025); applications to EEG, financial, and astrophysical data · [Conference abstract](https://openrepository.aut.ac.nz/server/api/core/bitstreams/3863199d-5d65-449d-be14-1fea31f7e441/content#page=17) · [Slides](https://github.com/avivajpeyi/talk-aut-spline-psd-backup/releases).
+        {{< bayescomp-aut-talks >}}
 
         - **NZ Gravity Journal Club** — *Highlights from GWTC-4: BBH populations from 150+ GW events* (22 Sep 2025) · [Slides](https://docs.google.com/presentation/d/1zp287daaaeUmR21-vJWLZHquXVhSRs4q8Q1y-Zu-5Fw/preview)
 
