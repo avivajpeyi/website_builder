@@ -15,8 +15,6 @@ sections:
         Selected invited talks, seminars, and conference presentations. Slides
         and recordings are linked where available.
 
-        {{< avi-talk-media "covers" >}}
-
         ### 2026
         - **[New Zealand Statistical Association Conference, University of Auckland](https://www.stats.org.nz/nzsa2026/schedule.php)** — *Flexible Spectral Models for Gravitational-Wave Astronomy* (14 Dec 2026) · [animations](https://avivajpeyi.github.io/lisa_talk_plots/nzsa/).
         - **[FQCP 2026 Training Workshop](https://indico.ictp-ap.ucas.ac.cn/event/5/overview), ICTP-AP / UCAS, Beijing** — *Bayesian inference for gravitational waves* (tutorial-session lecture, Aug–Sep 2026). A hands-on introduction to parameter estimation for compact-binary signals in LIGO and LISA · [Course materials, notebooks and animations](https://nz-gravity.github.io/FQCP2026_GW_data_analysis/).
@@ -50,6 +48,8 @@ sections:
         ### 2019
         - **OzGrav Retreat** — *A high-mass black hole search* (Nov 2019)
         - **Mount Burnett Observatory** — *GPU computing in astronomy* (Feb 2019)
+
+        {{< avi-talk-media "covers" >}}
 
   - block: markdown
     id: outreach

@@ -1,4 +1,6 @@
 {{ if eq (.Get 0) "covers" }}
+<details class="talk-title-slides" style="margin:1.35rem 0 0;border-top:1px solid #8885;padding-top:0.8rem">
+<summary style="cursor:pointer;font-weight:600">View title slides</summary>
 <div aria-label="Selected title slides" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;margin:1.25rem 0 2rem">
 <figure style="margin:0;min-width:0"><img src="{{ "media/talks/cover-nzsa.png" | relURL }}" alt="Flexible spectral models for gravitational-wave astronomy" width="960" height="540" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border:1px solid #8885;border-radius:0.45rem;margin:0"><figcaption style="margin:0.4rem 0 0;font-size:0.9em">NZSA conference</figcaption></figure>
 <figure style="margin:0;min-width:0"><img src="{{ "media/talks/cover-fqcp.png" | relURL }}" alt="Bayesian inference for gravitational waves" width="960" height="540" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border:1px solid #8885;border-radius:0.45rem;margin:0"><figcaption style="margin:0.4rem 0 0;font-size:0.9em">FQCP training workshop</figcaption></figure>
@@ -7,6 +9,7 @@
 <figure style="margin:0;min-width:0"><img src="{{ "media/talks/cover-aut.png" | relURL }}" alt="Multivariate time-series analysis with splines" width="960" height="540" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border:1px solid #8885;border-radius:0.45rem;margin:0"><figcaption style="margin:0.4rem 0 0;font-size:0.9em">AUT Mathematical Modelling and Analytics Symposium</figcaption></figure>
 <figure style="margin:0;min-width:0"><img src="{{ "media/talks/cover-uoa.png" | relURL }}" alt="Unveiling the Universe’s GW Symphony" width="960" height="540" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border:1px solid #8885;border-radius:0.45rem;margin:0"><figcaption style="margin:0.4rem 0 0;font-size:0.9em">University of Auckland What We Do Seminar</figcaption></figure>
 </div>
+</details>
 {{ else if eq (.Get 0) "recordings" }}
 <div aria-label="Selected recordings" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;margin:1.25rem 0 2rem">
 <figure style="margin:0;min-width:0"><iframe src="https://www.youtube-nocookie.com/embed/IBqUUBmSSfI" title="PhD mid-candidature talk" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:0.45rem;background:#151515"></iframe><figcaption style="margin:0.4rem 0 0;font-size:0.9em"><a href="https://youtu.be/IBqUUBmSSfI">PhD mid-candidature talk</a></figcaption></figure>
