@@ -19,8 +19,8 @@ sections:
 
         ### 2026
         - **[New Zealand Statistical Association Conference, University of Auckland](https://www.stats.org.nz/nzsa2026/schedule.php)** — *Flexible Spectral Models for Gravitational-Wave Astronomy* (14 Dec 2026) · [animations](https://avivajpeyi.github.io/lisa_talk_plots/nzsa/).
-        - **[2026 International Training Workshop on Frontiers from Quanta to Cosmos Physics (FQCP2026)](https://indico.ictp-ap.ucas.ac.cn/event/5/overview), ICTP-AP / UCAS, Beijing** — delivered a training lecture for Master's and PhD students on Bayesian parameter estimation for compact binary coalescences in LIGO and LISA (Aug–Sep 2026) · [course materials and animations](https://nz-gravity.github.io/FQCP2026_GW_data_analysis/).
-        - **[2nd New Horizons for Psi Workshop, Beijing](https://indico.ictp-ap.ucas.ac.cn/event/3/contributions/61/)** — *Accelerated Bayesian noise estimation for multivariate and non-stationary LISA data* (25 Aug 2026).
+        - **[FQCP 2026 Training Workshop](https://indico.ictp-ap.ucas.ac.cn/event/5/overview), ICTP-AP / UCAS, Beijing** — *Bayesian inference for gravitational waves* (tutorial-session lecture, Aug–Sep 2026). A hands-on introduction to parameter estimation for compact-binary signals in LIGO and LISA · [Course materials, notebooks and animations](https://nz-gravity.github.io/FQCP2026_GW_data_analysis/).
+        - **[2nd New Horizons for Psi Workshop](https://indico.ictp-ap.ucas.ac.cn/event/3/timetable/?view=standard), UCAS, Beijing** — *Accelerated Bayesian noise estimation for multivariate and non-stationary LISA data* (research talk, 25 Aug 2026) · [Talk abstract](https://indico.ictp-ap.ucas.ac.cn/event/3/contributions/61/).
         - **L2D Noise Call (online)** — *Multivariate Bayesian P-spline Estimation of Spectral Density Matrices* · [related paper](https://arxiv.org/abs/2607.04833).
 
         ### 2025
@@ -34,8 +34,8 @@ sections:
 
         ### 2023
         - **University of Auckland, What We Do Seminar** — *Unveiling the Universe’s GW Symphony* (16 Aug 2023)
-        - **NZ Summer School on Gravitational Waves** — instruction on Bayesian parameter estimation for compact-binary inspiral signals (Feb 2023)
-        - **NZ Gravity Workshop, University of Canterbury** — *Parallelization Techniques*, one-hour tutorial (Aug 2023)
+        - **NZ Summer School on Gravitational Waves** — Bayesian parameter estimation for compact-binary inspiral signals (Feb 2023) · [Workshop notebook](https://avivajpeyi.github.io/gw_pe_tutorial/workshop_notebook.html).
+        - **NZ Gravity Workshop, University of Canterbury** — *Parallelization Techniques*, one-hour tutorial (Aug 2023) · [Tutorial materials](https://avivajpeyi.github.io/parallelization_techniques/).
 
         ### 2022
         - **LIGO Rates & Populations** — *GW151226 Follow-up: Outliers in Our Population?* (10 Mar 2022) · [View slides](https://docs.google.com/presentation/d/1ur-iRVfrnq1_j0uRnED_I3V5Dz28SCZBLyDONQDTOvs/preview)
