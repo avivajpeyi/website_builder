@@ -1,0 +1,49 @@
+<div class="featured-talks">
+  <style>
+    .featured-talks { margin-block: 0.7rem 1.15rem; }
+    .featured-talk { display:flex; flex-wrap:wrap; align-items:center; gap:0.8rem 1.25rem; padding:1rem 0; border-bottom:1px solid #8884; }
+    .featured-talk__copy { flex:1 1 15rem; min-width:0; }
+    .featured-talk__copy h4 { margin:0.22rem 0 0.35rem; font-size:1.14rem; line-height:1.28; }
+    .featured-talk__copy p { margin:0.35rem 0 0; font-size:0.98rem; line-height:1.5; }
+    .featured-talk__meta, .featured-talk__links, .featured-talk figcaption { font-size:0.85rem; }
+    .featured-talk__links { display:flex; flex-wrap:wrap; gap:0.15rem 0.8rem; margin-top:0.45rem; }
+    .featured-talk figure { flex:1 1 13rem; max-width:19rem; min-width:0; margin:0; }
+    .featured-talk video { display:block; width:100%; aspect-ratio:16/10; object-fit:contain; border:1px solid #8884; border-radius:0.45rem; background:#f5f6f8; margin:0; }
+    .featured-talk figcaption { margin-top:0.35rem; }
+    @media (max-width: 570px) { .featured-talk figure { flex-basis:100%; max-width:100%; } }
+  </style>
+  <article class="featured-talk" aria-labelledby="talk-nzsa-2026">
+    <div class="featured-talk__copy">
+      <div class="featured-talk__meta"><a href="https://www.stats.org.nz/nzsa2026/schedule.php">NZSA Conference</a> · University of Auckland · 14 Dec 2026</div>
+      <h4 id="talk-nzsa-2026">Flexible Spectral Models for Gravitational-Wave Astronomy</h4>
+      <p>Estimating how the power and correlations of LISA’s three data channels vary with frequency.</p>
+      <div class="featured-talk__links">
+        <a href="https://avivajpeyi.github.io/lisa_talk_plots/nzsa/">All animations</a>
+        <a href="https://github.com/avivajpeyi/talk-nzsa-2026-backup/releases" aria-label="NZSA private deck archive">Private deck archive</a>
+      </div>
+    </div>
+    <figure>
+      <video controls playsinline muted preload="none" aria-label="Coarse-graining the periodogram animation" poster="{{ "media/talks/nzsa-coarse-graining.jpg" | relURL }}">
+        <source src="{{ "media/talks/nzsa-coarse-graining.mp4" | relURL }}" type="video/mp4">
+      </video>
+      <figcaption>Coarse-graining the periodogram · 11 s</figcaption>
+    </figure>
+  </article>
+  <article class="featured-talk" aria-labelledby="talk-fqcp-2026">
+    <div class="featured-talk__copy">
+      <div class="featured-talk__meta"><a href="https://indico.ictp-ap.ucas.ac.cn/event/5/overview">FQCP Training Workshop</a> · ICTP-AP / UCAS, Beijing · Aug–Sep 2026</div>
+      <h4 id="talk-fqcp-2026">Bayesian Inference for Gravitational Waves</h4>
+      <p>A tutorial-session lecture on parameter estimation for compact-binary signals in LIGO and LISA.</p>
+      <div class="featured-talk__links">
+        <a href="https://nz-gravity.github.io/FQCP2026_GW_data_analysis/">Course materials</a>
+        <a href="https://github.com/avivajpeyi/talk-fqcp-2026-backup/releases" aria-label="FQCP private deck archive">Private deck archive</a>
+      </div>
+    </div>
+    <figure>
+      <video controls playsinline muted preload="none" aria-label="Precessing binary and gravitational-wave polarisations animation" poster="{{ "media/talks/fqcp-precessing-binary.jpg" | relURL }}">
+        <source src="{{ "media/talks/fqcp-precessing-binary.mp4" | relURL }}" type="video/mp4">
+      </video>
+      <figcaption><a href="https://nz-gravity.github.io/FQCP2026_GW_data_analysis/notebooks/02_lvk_signals_injections.html">Precessing binary and its waveform</a> · 14 s</figcaption>
+    </figure>
+  </article>
+</div>

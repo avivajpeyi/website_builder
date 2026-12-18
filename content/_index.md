@@ -1,7 +1,7 @@
 ---
 # Leave the homepage title empty to use the site title
 title: ''
-summary: 'Bayesian inference and research software for noisy time series, with Python and JAX.'
+summary: 'Avi Vajpeyi is a research fellow at the University of Auckland working on Bayesian inference, gravitational-wave astronomy, and LISA data analysis.'
 date: 2022-10-24
 type: landing
 

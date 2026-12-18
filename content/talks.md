@@ -16,14 +16,14 @@ sections:
         and recordings are linked where available.
 
         ### 2026
-        - **[New Zealand Statistical Association Conference, University of Auckland](https://www.stats.org.nz/nzsa2026/schedule.php)** — *Flexible Spectral Models for Gravitational-Wave Astronomy* (14 Dec 2026) · [animations](https://avivajpeyi.github.io/lisa_talk_plots/nzsa/).
-        - **[FQCP 2026 Training Workshop](https://indico.ictp-ap.ucas.ac.cn/event/5/overview), ICTP-AP / UCAS, Beijing** — *Bayesian inference for gravitational waves* (tutorial-session lecture, Aug–Sep 2026). A hands-on introduction to parameter estimation for compact-binary signals in LIGO and LISA · [Course materials, notebooks and animations](https://nz-gravity.github.io/FQCP2026_GW_data_analysis/).
-        - **[2nd New Horizons for Psi Workshop](https://indico.ictp-ap.ucas.ac.cn/event/3/timetable/?view=standard), UCAS, Beijing** — *Accelerated Bayesian noise estimation for multivariate and non-stationary LISA data* (research talk, 25 Aug 2026) · [Talk abstract](https://indico.ictp-ap.ucas.ac.cn/event/3/contributions/61/).
-        - **L2D Noise Call (online)** — *Multivariate Bayesian P-spline Estimation of Spectral Density Matrices* · [related paper](https://arxiv.org/abs/2607.04833).
+        {{< featured-talks >}}
+
+        - **[2nd New Horizons for Psi Workshop](https://indico.ictp-ap.ucas.ac.cn/event/3/timetable/?view=standard), UCAS, Beijing** — *Accelerated Bayesian noise estimation for multivariate and non-stationary LISA data* (research talk, 25 Aug 2026) · [Talk abstract](https://indico.ictp-ap.ucas.ac.cn/event/3/contributions/61/) · [Private deck archive](https://github.com/avivajpeyi/talk-beijing-new-horizons-backup/releases).
+        - **L2D Noise Call (online)** — *Multivariate Bayesian P-spline Estimation of Spectral Density Matrices* · [related paper](https://arxiv.org/abs/2607.04833) · [Private deck archive](https://github.com/avivajpeyi/talk-l2d-multivar-psd-backup/releases).
 
         ### 2025
         - **BayesComp 2025** — *Accelerating Bayesian Inference on Populations of Merging Binary Black Hole via Active Learning* (invited session, Jun 2025) · [Slides](https://avivajpeyi.github.io/BayesComp25/)
-        - **10th AUT Mathematical Modelling and Analytics Symposium** — *Multivariate time-series spectral analysis with splines* (Nov 2025); applications to EEG, financial, and astrophysical data · [Conference abstract](https://openrepository.aut.ac.nz/server/api/core/bitstreams/3863199d-5d65-449d-be14-1fea31f7e441/content#page=17)
+        - **10th AUT Mathematical Modelling and Analytics Symposium** — *Multivariate time-series spectral analysis with splines* (Nov 2025); applications to EEG, financial, and astrophysical data · [Conference abstract](https://openrepository.aut.ac.nz/server/api/core/bitstreams/3863199d-5d65-449d-be14-1fea31f7e441/content#page=17) · [Private deck archive](https://github.com/avivajpeyi/talk-aut-spline-psd-backup/releases).
 
         - **NZ Gravity Journal Club** — *Highlights from GWTC-4: BBH populations from 150+ GW events* (22 Sep 2025) · [View slides](https://docs.google.com/presentation/d/1zp287daaaeUmR21-vJWLZHquXVhSRs4q8Q1y-Zu-5Fw/preview)
 
@@ -31,7 +31,7 @@ sections:
         - **COMPAS Meeting** — *Active machine learning with deep GPs for COMPAS population inference* (Nov 2024)
 
         ### 2023
-        - **University of Auckland, What We Do Seminar** — *Unveiling the Universe’s GW Symphony* (16 Aug 2023)
+        - **University of Auckland, What We Do Seminar** — *Unveiling the Universe’s GW Symphony* (16 Aug 2023) · [Private deck archive](https://github.com/avivajpeyi/talk-uoa-physics-backup/releases).
         - **NZ Summer School on Gravitational Waves** — Bayesian parameter estimation for compact-binary inspiral signals (Feb 2023) · [Workshop notebook](https://avivajpeyi.github.io/gw_pe_tutorial/workshop_notebook.html).
         - **NZ Gravity Workshop, University of Canterbury** — *Parallelization Techniques*, one-hour tutorial (Aug 2023) · [Tutorial materials](https://avivajpeyi.github.io/parallelization_techniques/).
 
@@ -49,7 +49,7 @@ sections:
         - **OzGrav Retreat** — *A high-mass black hole search* (Nov 2019)
         - **Mount Burnett Observatory** — *GPU computing in astronomy* (Feb 2019)
 
-        {{< avi-talk-media "covers" >}}
+        [Talk archive index (private GitHub)](https://github.com/avivajpeyi/talk-archive)
 
   - block: markdown
     id: outreach
